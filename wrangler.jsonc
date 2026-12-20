@@ -9,5 +9,9 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  "vars": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://wlntorwgjpnuppejkbek.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndsbnRvcndnanBudXBwZWprYmVrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3NTU3NzQsImV4cCI6MjExMzMzMTc3NH0.5pa-JWh8vKfN6BJ7lwc0ttHIWRD7woCNPS_l2kwsq3I"
+  }
 }
